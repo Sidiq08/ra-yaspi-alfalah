@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" fill="#ECF0E9"/>
+  <rect x="20" y="20" width="560" height="380" rx="12" stroke="#1C1917" stroke-opacity="0.09" stroke-width="1"/>
+  <path d="M180 250L265 135L320 205L355 162L420 250H180Z" stroke="#166534" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round"/><circle cx="365" cy="118" r="18" stroke="#B45309" stroke-width="1.75" stroke-opacity="0.35"/>
+  <text x="44" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#166534">DOKUMENTASI 04 — PRESTASI &AMP; PRAMUKA</text>
+  <text x="300" y="318" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#1C1917">Pramuka Prasiaga &amp; Tadabur Alam</text>
+  <text x="300" y="346" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#57534E">Placeholder foto kegiatan RA Yaspi Al-Falah Cibeber</text>
+</svg>
