@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="assets/images/logo-rayaspi-alfalah.png">
+  <link rel="icon" type="image/png" href="assets/images/logo-rayaspi-alfalah.png">
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,8 +52,8 @@
           <li><a href="#guru" class="nav-link">Guru</a></li>
           <li><a href="#galeri" class="nav-link">Galeri Kegiatan</a></li>
         </ul>
-        <a href="#kontak" class="btn btn-primary nav-cta">
-          <span>Info Pendaftaran / Kontak</span>
+        <a href="#ppdb" class="btn btn-primary nav-cta">
+          <span>Info PPDB / Kontak</span>
           <i data-lucide="arrow-up-right" aria-hidden="true"></i>
         </a>
       </nav>
@@ -64,29 +64,79 @@
         <i data-lucide="x" class="icon-close" aria-hidden="true"></i>
       </button>
     </div>
+  </header>
 
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <nav aria-label="Navigasi Seluler" class="container mobile-nav-inner">
-        <ul class="mobile-nav-list">
-          <li><a href="#profil" class="mobile-nav-link">Profil &amp; Visi Misi</a></li>
-          <li><a href="#program" class="mobile-nav-link">Program Unggulan Metode Ummi</a></li>
-          <li><a href="#kurikulum" class="mobile-nav-link">Kurikulum Berbasis Cinta &amp; Deep Learning</a></li>
-          <li><a href="#pembiasaan" class="mobile-nav-link">Pembiasaan &amp; Profil Lulusan</a></li>
-          <li><a href="#guru" class="mobile-nav-link">Pendidik &amp; Tenaga Kependidikan</a></li>
-          <li><a href="#galeri" class="mobile-nav-link">Galeri Kegiatan</a></li>
-        </ul>
-        <div class="mobile-nav-actions">
-          <a href="#kontak" class="btn btn-primary btn-full">Info Pendaftaran / Kontak</a>
+  <!-- Mobile Navigation Drawer (di luar header agar tidak terpotong backdrop-filter) -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <nav aria-label="Navigasi Seluler" class="container mobile-nav-inner">
+      <span class="mobile-nav-caption">Menu Navigasi</span>
+      <ul class="mobile-nav-list">
+        <li>
+          <a href="#profil" class="mobile-nav-link">
+            <span>Profil &amp; Visi Misi</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#program" class="mobile-nav-link">
+            <span>Program Unggulan Metode Ummi</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#kurikulum" class="mobile-nav-link">
+            <span>Kurikulum Berbasis Cinta &amp; Deep Learning</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#pembiasaan" class="mobile-nav-link">
+            <span>Pembiasaan &amp; Profil Lulusan</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#guru" class="mobile-nav-link">
+            <span>Pendidik &amp; Tenaga Kependidikan</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#galeri" class="mobile-nav-link">
+            <span>Galeri Kegiatan</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#ppdb" class="mobile-nav-link">
+            <span>PPDB 2027/2028</span>
+            <i data-lucide="chevron-right" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+      <div class="mobile-nav-actions">
+        <a href="#ppdb" class="btn btn-primary btn-full">
+          <span>Info PPDB / Kontak Admin</span>
+          <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+        </a>
+        <div class="mobile-nav-socials">
           <a href="https://www.instagram.com/rayaspialfalah" target="_blank" rel="noopener noreferrer"
             class="btn btn-secondary btn-full">
             <i data-lucide="instagram" aria-hidden="true"></i>
-            <span>@rayaspialfalah</span>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.tiktok.com/@ra.yaspi.al.falah" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary btn-full">
+            <svg class="lucide icon-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+            </svg>
+            <span>TikTok</span>
           </a>
         </div>
-      </nav>
-    </div>
-  </header>
+      </div>
+    </nav>
+  </div>
 
   <main id="main-content">
     <!-- 2. HERO SECTION -->
@@ -113,14 +163,22 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#program" class="btn btn-primary btn-lg">
-              <span>Lihat Program Unggulan</span>
+            <a href="#ppdb" class="btn btn-primary btn-lg">
+              <span>Info PPDB 2027/2028</span>
               <i data-lucide="arrow-down" aria-hidden="true"></i>
             </a>
             <a href="https://www.instagram.com/rayaspialfalah" target="_blank" rel="noopener noreferrer"
               class="btn btn-secondary btn-lg">
               <i data-lucide="instagram" aria-hidden="true"></i>
               <span>@rayaspialfalah</span>
+            </a>
+            <a href="https://www.tiktok.com/@ra.yaspi.al.falah" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg">
+              <svg class="lucide icon-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+              </svg>
+              <span>TikTok</span>
             </a>
           </div>
 
@@ -144,7 +202,7 @@
           <div class="hero-frame" data-parallax-container>
             <div class="hero-accent-shape" data-parallax="0.18" aria-hidden="true"></div>
             <figure class="hero-figure" data-parallax="-0.08">
-              <img src="assets/images/hero-classroom.jpg"
+              <img src="assets/images/sekolah-2.jpg"
                 alt="Ruang belajar anak usia dini RA Yaspi Al-Falah Cibeber yang hangat, terang, dan penuh keceriaan"
                 class="hero-image" width="720" height="540">
               <figcaption class="hero-caption">
@@ -176,7 +234,7 @@
           </p>
 
           <figure class="editorial-photo">
-            <img src="assets/images/selayang-pandang.jpg"
+            <img src="assets/images/sekolah-1.jpg"
               alt="Sudut belajar huruf hijaiyah dan pembiasaan ibadah di RA Yaspi Al-Falah Cibeber" loading="lazy"
               width="560" height="420">
             <figcaption>Sudut pembiasaan literasi Al-Qur'an dan kemandirian anak di ruang kelas.</figcaption>
@@ -838,7 +896,7 @@
       </div>
     </section>
 
-    <!-- 8. GALERI & SOROTAN KEGIATAN (9 AGENDA UTAMA) -->
+    <!-- 8. GALERI & SOROTAN KEGIATAN (10 AGENDA UTAMA) -->
     <section id="galeri" class="section-padding section-surface">
       <div class="container">
         <div class="gallery-header" data-reveal>
@@ -846,13 +904,14 @@
             <span class="eyebrow">Jejak Aktivitas</span>
             <h2 class="section-title">Galeri &amp; Sorotan Kegiatan</h2>
             <p class="section-subtitle">
-              Sembilan agenda utama pembinaan ibadah, kunjungan edukatif, kepramukaan prasiaga, hingga syiar Al-Qur'an
-              di RA Yaspi Al-Falah Cibeber.
+              Sepuluh agenda utama pembinaan ibadah, kunjungan edukatif, kepramukaan prasiaga, pembelajaran kelas,
+              hingga
+              syiar Al-Qur'an di RA Yaspi Al-Falah Cibeber.
             </p>
           </div>
 
           <div class="gallery-filters" role="group" aria-label="Filter kategori kegiatan">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua (9)</button>
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua (10)</button>
             <button type="button" class="filter-btn" data-filter="keagamaan" aria-pressed="false">Keagamaan &amp;
               Al-Qur'an</button>
             <button type="button" class="filter-btn" data-filter="edukasi" aria-pressed="false">Edukasi &amp;
@@ -1025,6 +1084,24 @@
               </div>
             </button>
           </article>
+
+          <!-- 10 -->
+          <article class="gallery-item" data-category="edukasi" data-reveal>
+            <button type="button" class="gallery-trigger" data-lightbox-index="9"
+              aria-label="Lihat detail foto Kegiatan Belajar Mengajar di Kelas: Bimbingan Personal Guru Dukung Tumbuh Kembang Siswa RA Yaspi Al-Falah">
+              <div class="gallery-media">
+                <img src="assets/images/kegiatan-10.jpg"
+                  alt="Kegiatan Belajar Mengajar di Kelas: Bimbingan Personal Guru Dukung Tumbuh Kembang Siswa RA Yaspi Al-Falah"
+                  loading="lazy" width="600" height="420">
+                <span class="gallery-zoom"><i data-lucide="expand" aria-hidden="true"></i></span>
+              </div>
+              <div class="gallery-meta">
+                <span class="gallery-cat">Edukasi &amp; Kunjungan</span>
+                <h3>Kegiatan Belajar Mengajar di Kelas</h3>
+                <p>Bimbingan Personal Guru Dukung Tumbuh Kembang Siswa RA Yaspi Al-Falah.</p>
+              </div>
+            </button>
+          </article>
         </div>
 
         <p class="gallery-empty" id="galleryEmpty" hidden>
@@ -1033,21 +1110,176 @@
       </div>
     </section>
 
+    <!-- 9. PENERIMAAN PESERTA DIDIK BARU (PPDB 2027/2028) -->
+    <section id="ppdb" class="section-padding section-divider">
+      <div class="container">
+        <div class="section-intro-row" data-reveal>
+          <div>
+            <span class="eyebrow">Penerimaan Peserta Didik Baru</span>
+            <h2 class="section-title">PPDB Tahun Pelajaran 2027/2028</h2>
+          </div>
+          <p class="section-intro-note">
+            RA Yaspi Al-Falah Cibeber membuka pendaftaran peserta didik baru. Mari bergabung bersama lingkungan belajar
+            Qur'ani yang hangat, ceria, dan penuh kasih sayang.
+          </p>
+        </div>
+
+        <div class="ppdb-layout">
+          <div class="ppdb-info-column" data-reveal>
+            <div class="ppdb-quad-grid">
+              <article class="ppdb-card">
+                <div class="ppdb-card-head">
+                  <i data-lucide="book-open-check" aria-hidden="true"></i>
+                  <h3>Program Unggulan</h3>
+                </div>
+                <ul class="ppdb-list">
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Tahsin dan Tahfidz Metode UMMI</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Khotmil Qur'an</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Fun Learning</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Fun Calistung</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Kosakata Bahasa Arab dan Bahasa Inggris</span>
+                  </li>
+                </ul>
+              </article>
+
+              <article class="ppdb-card">
+                <div class="ppdb-card-head">
+                  <i data-lucide="sparkles" aria-hidden="true"></i>
+                  <h3>Kegiatan &amp; Ekstrakurikuler</h3>
+                </div>
+                <ul class="ppdb-list">
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Prasiaga</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Hafalan Surat Pendek</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Outing Class</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Pembiasaan Shalat Dhuha</span></li>
+                </ul>
+              </article>
+
+              <article class="ppdb-card">
+                <div class="ppdb-card-head">
+                  <i data-lucide="school" aria-hidden="true"></i>
+                  <h3>Fasilitas Madrasah</h3>
+                </div>
+                <ul class="ppdb-list">
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Ruang Kelas yang Nyaman</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Ruang Multimedia</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Lapangan Olahraga</span></li>
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Playground</span></li>
+                </ul>
+              </article>
+
+              <article class="ppdb-card ppdb-card-accent">
+                <div class="ppdb-card-head">
+                  <i data-lucide="file-text" aria-hidden="true"></i>
+                  <h3>Persyaratan Pendaftaran</h3>
+                </div>
+                <ul class="ppdb-list">
+                  <li><i data-lucide="check" aria-hidden="true"></i><span>Mengisi Formulir Pendaftaran</span></li>
+                  <li>
+                    <i data-lucide="check" aria-hidden="true"></i>
+                    <div>
+                      <span>Fotocopy 2 lembar:</span>
+                      <ul class="ppdb-sublist">
+                        <li>Kartu Keluarga (KK)</li>
+                        <li>Akta Kelahiran</li>
+                      </ul>
+                    </div>
+                  </li>
+                </ul>
+              </article>
+            </div>
+
+            <!-- Admin PPDB -->
+            <div class="ppdb-admin-block">
+              <div class="ppdb-admin-head">
+                <div>
+                  <span class="ppdb-admin-kicker">Layanan Informasi &amp; Pendaftaran</span>
+                  <h3>Hubungi Admin PPDB</h3>
+                </div>
+                <p>Konsultasi jadwal kunjungan, formulir pendaftaran, dan informasi PPDB via WhatsApp atau telepon:</p>
+              </div>
+
+              <div class="ppdb-admin-grid">
+                <article class="ppdb-admin-card">
+                  <span class="ppdb-admin-role">Kepala RA • Admin PPDB</span>
+                  <h4>Novi Novianti, S.Pd.</h4>
+                  <a href="tel:085795948133" class="ppdb-phone-link">
+                    <i data-lucide="phone" aria-hidden="true"></i>
+                    <span>085795948133</span>
+                  </a>
+                  <a href="https://wa.me/6285795948133?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20informasi%20PPDB%20RA%20Yaspi%20Al-Falah%202027%2F2028."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full ppdb-wa-btn">
+                    <i data-lucide="message-circle" aria-hidden="true"></i>
+                    <span>Chat WhatsApp</span>
+                  </a>
+                </article>
+
+                <article class="ppdb-admin-card">
+                  <span class="ppdb-admin-role">Guru Kelompok A • Admin PPDB</span>
+                  <h4>Yani Nuraeni, S.Pd.I.</h4>
+                  <a href="tel:085322622674" class="ppdb-phone-link">
+                    <i data-lucide="phone" aria-hidden="true"></i>
+                    <span>085322622674</span>
+                  </a>
+                  <a href="https://wa.me/6285322622674?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20informasi%20PPDB%20RA%20Yaspi%20Al-Falah%202027%2F2028."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full ppdb-wa-btn">
+                    <i data-lucide="message-circle" aria-hidden="true"></i>
+                    <span>Chat WhatsApp</span>
+                  </a>
+                </article>
+
+                <article class="ppdb-admin-card">
+                  <span class="ppdb-admin-role">Guru Pendamping A • Admin PPDB</span>
+                  <h4>Emi Sumiati, S.Pd.</h4>
+                  <a href="tel:085711114750" class="ppdb-phone-link">
+                    <i data-lucide="phone" aria-hidden="true"></i>
+                    <span>085711114750</span>
+                  </a>
+                  <a href="https://wa.me/6285711114750?text=Assalamu%27alaikum%2C%20saya%20ingin%20bertanya%20informasi%20PPDB%20RA%20Yaspi%20Al-Falah%202027%2F2028."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full ppdb-wa-btn">
+                    <i data-lucide="message-circle" aria-hidden="true"></i>
+                    <span>Chat WhatsApp</span>
+                  </a>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <aside class="ppdb-poster-column" data-reveal data-reveal-delay="100">
+            <figure class="ppdb-poster-frame">
+              <img src="assets/images/brosur-ppdb-2027-2028.jpg"
+                alt="Brosur resmi Penerimaan Peserta Didik Baru (PPDB) RA Yaspi Al-Falah Tahun Pelajaran 2027/2028"
+                loading="lazy" width="600" height="750">
+              <figcaption>Brosur Resmi PPDB RA Yaspi Al-Falah Cibeber 2027/2028</figcaption>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
     <!-- PRE-FOOTER: INFO PENDAFTARAN & KONTAK -->
-    <section id="kontak" class="section-padding section-divider">
+    <section id="kontak" class="section-padding section-surface">
       <div class="container contact-band" data-reveal>
         <div class="contact-copy">
           <span class="eyebrow">Info Pendaftaran &amp; Kunjungan</span>
           <h2 class="section-title">Mari Bertumbuh Bersama di RA Yaspi Al-Falah</h2>
           <p class="body-prose">
             Kami mengundang Ayah dan Bunda untuk bersilaturahmi langsung ke madrasah atau mengikuti informasi terbaru
-            kegiatan harian serta Penerimaan Peserta Didik Baru (PPDB) melalui kanal resmi kami.
+            kegiatan harian serta Penerimaan Peserta Didik Baru (PPDB) melalui kanal resmi Instagram dan TikTok kami.
           </p>
           <div class="contact-actions">
             <a href="https://www.instagram.com/rayaspialfalah" target="_blank" rel="noopener noreferrer"
               class="btn btn-primary btn-lg">
               <i data-lucide="instagram" aria-hidden="true"></i>
-              <span>Kunjungi Instagram @rayaspialfalah</span>
+              <span>Instagram @rayaspialfalah</span>
+            </a>
+            <a href="https://www.tiktok.com/@ra.yaspi.al.falah" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-lg">
+              <svg class="lucide icon-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+              </svg>
+              <span>TikTok @ra.yaspi.al.falah</span>
             </a>
             <button type="button" class="btn btn-secondary btn-lg" id="copyAddressBtn">
               <i data-lucide="copy" aria-hidden="true"></i>
@@ -1108,6 +1340,7 @@
           <li><a href="#pembiasaan">Pembiasaan &amp; Profil Lulusan</a></li>
           <li><a href="#guru">Struktur Pendidik</a></li>
           <li><a href="#galeri">Galeri Kegiatan</a></li>
+          <li><a href="#ppdb">PPDB 2027/2028</a></li>
         </ul>
       </div>
 
@@ -1119,11 +1352,21 @@
           NPSN: 69733768<br>
           Status: Terakreditasi B
         </p>
-        <a href="https://www.instagram.com/rayaspialfalah" target="_blank" rel="noopener noreferrer"
-          class="footer-social">
-          <i data-lucide="instagram" aria-hidden="true"></i>
-          <span>instagram.com/rayaspialfalah</span>
-        </a>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/rayaspialfalah" target="_blank" rel="noopener noreferrer"
+            class="footer-social">
+            <i data-lucide="instagram" aria-hidden="true"></i>
+            <span>instagram.com/rayaspialfalah</span>
+          </a>
+          <a href="https://www.tiktok.com/@ra.yaspi.al.falah" target="_blank" rel="noopener noreferrer"
+            class="footer-social">
+            <svg class="lucide icon-tiktok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+            </svg>
+            <span>tiktok.com/@ra.yaspi.al.falah</span>
+          </a>
+        </div>
       </div>
     </div>
 
@@ -1159,7 +1402,7 @@
           <button type="button" class="lightbox-nav-btn" id="lightboxPrev" aria-label="Kegiatan sebelumnya">
             <i data-lucide="chevron-left" aria-hidden="true"></i>
           </button>
-          <span class="lightbox-counter" id="lightboxCounter">1 / 9</span>
+          <span class="lightbox-counter" id="lightboxCounter">1 / 10</span>
           <button type="button" class="lightbox-nav-btn" id="lightboxNext" aria-label="Kegiatan berikutnya">
             <i data-lucide="chevron-right" aria-hidden="true"></i>
           </button>

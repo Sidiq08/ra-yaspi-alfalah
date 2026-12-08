@@ -42,6 +42,7 @@ function initStickyHeader() {
 }
 
 function initMobileDrawer() {
+  const header = document.getElementById('siteHeader');
   const toggleBtn = document.getElementById('navToggle');
   const drawer = document.getElementById('mobileDrawer');
   if (!toggleBtn || !drawer) return;
@@ -51,13 +52,16 @@ function initMobileDrawer() {
     toggleBtn.setAttribute('aria-label', 'Buka menu navigasi');
     drawer.hidden = true;
     document.body.style.overflow = '';
+    if (header) header.classList.remove('is-menu-open');
   };
 
   const openDrawer = () => {
     toggleBtn.setAttribute('aria-expanded', 'true');
     toggleBtn.setAttribute('aria-label', 'Tutup menu navigasi');
     drawer.hidden = false;
+    drawer.scrollTop = 0;
     document.body.style.overflow = 'hidden';
+    if (header) header.classList.add('is-menu-open');
   };
 
   toggleBtn.addEventListener('click', () => {
